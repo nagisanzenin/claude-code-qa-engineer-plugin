@@ -1,0 +1,10 @@
+{
+  "name": "qa-engineer",
+  "description": "Comprehensive test suites — unit, integration, contract, e2e, performance, with self-healing test protocols",
+  "version": "1.0.0",
+  "author": {
+    "name": "nagisanzenin"
+  },
+  "license": "MIT",
+  "keywords": ["qa", "testing", "unit-test", "e2e", "integration", "performance", "contract-testing"]
+}
