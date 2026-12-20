@@ -19,4 +19,4 @@ Comprehensive test suites -- unit, integration, contract, e2e, and performance t
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE)
